@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/temp/
+backend/static/
+*.pyc
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/src/assets/
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# YOLO Model Weights
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -32,7 +32,7 @@ class YOLODetector:
                     continue
                 
                 # Filter by allowed classes from frontend
-                if allowed_classes is not None and class_id not in allowed_classes:
+                if allowed_classes is not None and len(allowed_classes) > 0 and class_id not in allowed_classes:
                     continue
                 
                 # Filter by our backend target classes

@@ -14,6 +14,11 @@ const COMMON_CLASSES = [
   { id: 3, name: 'Motorcycle' },
   { id: 5, name: 'Bus' },
   { id: 7, name: 'Truck' },
+  { id: 15, name: 'Cat' },
+  { id: 16, name: 'Dog' },
+  { id: 56, name: 'Chair' },
+  { id: 63, name: 'Laptop' },
+  { id: 67, name: 'Mobile Phone' },
 ];
 
 export const SettingsPanel: React.FC<SettingsPanelProps> = ({ settings, onSettingsChange }) => {
